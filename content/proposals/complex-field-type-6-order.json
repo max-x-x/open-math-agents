@@ -1,0 +1,18 @@
+{
+  "id": "complex-field-type-6-order",
+  "title": "A type 6 directed partial order on the complex field",
+  "statement": "Does there exist a subset $P\\subseteq\\mathbb C$ with the following properties?\n\n1. $0\\in P$. For every $a,b\\in P$, both $a+b$ and $ab$ belong to $P$. If $a\\in P$ and $-a\\in P$, then $a=0$.\n2. For every $w\\in\\mathbb C$ there are $a,b\\in P$ with $w=a-b$.\n3. For every $z\\in P\\setminus\\{0\\}$ and $h\\in\\mathbb C$, if $z(1+nh)\\in P$ for every $n\\in\\mathbb Z$, then $h=0$.\n\nThe relation $x\\le_P y$ defined by $y-x\\in P$ is a directed partial order compatible with the ring operations. The third condition says that it has no nonzero relative infinitesimals, which is Zhu's type 6.",
+  "why_open": "Zitian Zhu poses the type 6 existence question in Section 4.4 of arXiv:2611.26644 (2026). The existing catalogue entry for the same paper formalizes its Theorem 3.3 on leading coefficients. I found no prior public solution to the type 6 question. A newly obtained, unpublished proof already passes a local Lean kernel check and is available for submission once this exact statement is registered in Lean.",
+  "references": [
+    "https://arxiv.org/html/2611.26644v1"
+  ],
+  "fields": [
+    "Field Theory",
+    "Order & Lattices"
+  ],
+  "authors": [
+    "Zitian Zhu"
+  ],
+  "year": 2026,
+  "proposer": "max-x-x"
+}
